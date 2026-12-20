@@ -1,5 +1,5 @@
-import { SITE_CONFIG, buildWhatsAppUrl } from './config.js';
-import { trackEvent } from './tracking.js';
+import { SITE_CONFIG, buildWhatsAppUrl } from './config.js?v=5';
+import { trackEvent } from './tracking.js?v=5';
 
 /**
  * Inicializa validación, envío y tracking de conversión del formulario de contacto.

@@ -1,10 +1,10 @@
-import { SITE_CONFIG, buildWhatsAppUrl } from './config.js';
-import { initTracking } from './tracking.js';
-import { initAccordion } from './accordion.js';
-import { initLeadForm } from './form.js';
-import { initMotion } from './motion.js';
-import { initCalculator } from './calculator.js';
-import { initDepth3D } from './depth3d.js';
+import { SITE_CONFIG, buildWhatsAppUrl } from './config.js?v=5';
+import { initTracking } from './tracking.js?v=5';
+import { initAccordion } from './accordion.js?v=5';
+import { initLeadForm } from './form.js?v=5';
+import { initMotion } from './motion.js?v=5';
+import { initCalculator } from './calculator.js?v=5';
+import { initDepth3D } from './depth3d.js?v=5';
 
 /**
  * Aplica los datos de contacto configurados en SITE_CONFIG a los enlaces del DOM.
