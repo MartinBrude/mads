@@ -4,7 +4,7 @@
  */
 export const SITE_CONFIG = {
   brandName: 'Mads',
-  email: 'hola@mads.com.ar',
+  email: 'hola@mads.ar',
   whatsappDisplay: '+34 658 444 935',
   // Formato internacional sin "+" ni espacios
   whatsappNumber: '34658444935',
