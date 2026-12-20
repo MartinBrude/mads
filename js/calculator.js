@@ -35,10 +35,12 @@ export function initCalculator() {
     standardOut.textContent = `${formatUsd(standardTotal)} / mes`;
 
     if (variableNote) {
-      variableNote.textContent =
+      const varPart =
         excess > 0
-          ? `Incluye ${formatUsd(variableFee)} (15% sobre ${formatUsd(excess)} excedentes)`
-          : 'Sin comisión variable hasta USD 100 de inversión';
+          ? `Incluye ${formatUsd(variableFee)} (15% sobre ${formatUsd(excess)} excedentes). `
+          : 'Sin comisión variable hasta USD 100. ';
+      variableNote.textContent =
+        `${varPart}Solo honorarios de gestión: los ${formatUsd(spend)} de publicidad se abonan aparte directo a Google.`;
     }
 
     const min = Number(slider.min) || 100;
