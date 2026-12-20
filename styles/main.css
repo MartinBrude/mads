@@ -825,6 +825,42 @@ input {
 }
 
 /* ==========================================================================
+   Banda Editorial: Desarrollos a medida
+   ========================================================================== */
+.section-band {
+  padding-block: 2.25rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.band-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .band-inner {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+.band-kicker {
+  display: block;
+  color: var(--accent);
+  margin-bottom: 0.35rem;
+}
+
+.band-text {
+  font-family: var(--font-serif);
+  font-size: clamp(1.25rem, 2vw, 1.55rem);
+  line-height: 1.25;
+  color: var(--ink);
+}
+
+/* ==========================================================================
    7. Footer & Botón Flotante WhatsApp (Mobile)
    ========================================================================== */
 .site-footer {
