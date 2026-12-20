@@ -584,8 +584,59 @@ input {
   color: var(--ink-on-dark-muted);
   font-size: 1.05rem;
   line-height: 1.65;
-  margin-bottom: 2.25rem;
+  margin-bottom: 1.75rem;
   max-width: 48ch;
+}
+
+.pricing-box {
+  border: 1px solid var(--border-dark);
+  margin-bottom: 2rem;
+  max-width: 44ch;
+}
+
+.pricing-row {
+  padding: 1.15rem 1.25rem;
+}
+
+.pricing-row + .pricing-row {
+  border-top: 1px solid var(--border-dark);
+}
+
+.pricing-row-pilot {
+  background-color: rgba(250, 249, 246, 0.04);
+}
+
+.pricing-label {
+  display: block;
+  color: var(--ink-on-dark-muted);
+  font-size: 0.7rem;
+  margin-bottom: 0.4rem;
+}
+
+.pricing-amount {
+  font-family: var(--font-serif);
+  font-size: clamp(1.75rem, 2.8vw, 2.2rem);
+  line-height: 1.1;
+  color: var(--ink-on-dark);
+  margin-bottom: 0.45rem;
+}
+
+.pricing-unit {
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  color: var(--ink-on-dark-muted);
+}
+
+.pricing-sub {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--ink-on-dark-muted);
+}
+
+.pricing-pilot-val {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #8EB8AA;
 }
 
 .check-list {
