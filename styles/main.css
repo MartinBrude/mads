@@ -850,19 +850,11 @@ input {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  justify-content: space-between;
-  gap: 1.5rem 2rem;
+  gap: 1.25rem;
 }
 
 .band-inner .btn {
   flex-shrink: 0;
-}
-
-@media (min-width: 768px) {
-  .band-inner {
-    flex-direction: row;
-    align-items: center;
-  }
 }
 
 .band-kicker {
@@ -873,8 +865,8 @@ input {
 
 .band-text {
   font-family: var(--font-serif);
-  font-size: clamp(1.25rem, 2vw, 1.55rem);
-  line-height: 1.25;
+  font-size: clamp(1.15rem, 1.75vw, 1.45rem);
+  line-height: 1.3;
   color: var(--ink);
 }
 
