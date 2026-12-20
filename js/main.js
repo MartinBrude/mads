@@ -4,6 +4,7 @@ import { initAccordion } from './accordion.js';
 import { initLeadForm } from './form.js';
 import { initMotion } from './motion.js';
 import { initCalculator } from './calculator.js';
+import { initDepth3D } from './depth3d.js';
 
 /**
  * Aplica los datos de contacto configurados en SITE_CONFIG a los enlaces del DOM.
@@ -32,4 +33,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initLeadForm();
   initMotion();
   initCalculator();
+  initDepth3D();
 });
