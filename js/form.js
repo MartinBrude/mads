@@ -49,13 +49,20 @@ export function initLeadForm() {
         ciudad: data.ciudad,
       });
 
-      const waMessage = `Hola! Soy ${data.nombre} (${data.especialidad}) en ${data.ciudad}. Mi contacto es ${data.contacto}. Quiero pedir presupuesto para Google Ads en mi consultorio (programa piloto 60 días al 50%).`;
+      const waMessage = `Hola! Soy ${data.nombre} (${data.especialidad}) en ${data.ciudad}. Mi contacto es ${data.contacto}. Quiero coordinar una call para Google Ads en mi consultorio (programa piloto 60 días al 50%).`;
       const waUrl = buildWhatsAppUrl(waMessage);
+
+      if (!SITE_CONFIG.formEndpoint) {
+        const opened = window.open(waUrl, '_blank', 'noopener,noreferrer');
+        if (!opened) {
+          window.location.href = waUrl;
+        }
+      }
 
       feedback.classList.add('is-success');
       feedback.innerHTML = SITE_CONFIG.formEndpoint
-        ? 'Consulta enviada. Te respondo a la brevedad para coordinar.'
-        : `¡Listo, ${escapeHtml(data.nombre)}! <a href="${waUrl}" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-weight:500;">Tocá acá para enviar tu consulta directo por WhatsApp &rarr;</a>`;
+        ? 'Consulta enviada. Te respondo a la brevedad para coordinar la call.'
+        : `¡Listo, ${escapeHtml(data.nombre)}! Abrimos WhatsApp con tus datos cargados. Si no se abrió, <a href="${waUrl}" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-weight:500;">tocá acá &rarr;</a>`;
 
       form.reset();
     } catch {
