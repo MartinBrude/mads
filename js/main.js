@@ -2,6 +2,8 @@ import { SITE_CONFIG, buildWhatsAppUrl } from './config.js';
 import { initTracking } from './tracking.js';
 import { initAccordion } from './accordion.js';
 import { initLeadForm } from './form.js';
+import { initMotion } from './motion.js';
+import { initCalculator } from './calculator.js';
 
 /**
  * Aplica los datos de contacto configurados en SITE_CONFIG a los enlaces del DOM.
@@ -28,4 +30,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initTracking();
   initAccordion();
   initLeadForm();
+  initMotion();
+  initCalculator();
 });

@@ -961,5 +961,196 @@ input {
   }
   *, *::before, *::after {
     transition: none !important;
+    animation: none !important;
   }
+}
+
+/* ==========================================================================
+   8. Editorial Motion, Live Indicator & Interactive Pricing Estimator
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+}
+
+.scroll-progress {
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 100%;
+  height: 2px;
+  background-color: var(--accent);
+  transform-origin: left center;
+  transform: scaleX(0);
+  pointer-events: none;
+}
+
+/* Scroll Reveal */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[data-reveal].is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Live Pulse Dot on Hero Case Study */
+.ledger-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--accent);
+  position: relative;
+}
+
+.status-dot::after {
+  content: '';
+  position: absolute;
+  inset: -3px;
+  border-radius: 50%;
+  border: 1px solid var(--accent);
+  opacity: 0;
+  animation: pulse-ring 2.2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.7);
+    opacity: 0.75;
+  }
+  70%, 100% {
+    transform: scale(1.9);
+    opacity: 0;
+  }
+}
+
+/* Interactive Ledger Row Highlight */
+.ledger-metrics .metric-row {
+  cursor: pointer;
+  margin-inline: -0.75rem;
+  padding-inline: 0.75rem;
+  border-left: 2px solid transparent;
+  transition: background-color 0.28s ease, border-color 0.28s ease;
+}
+
+.ledger-metrics .metric-row.is-active,
+.ledger-metrics .metric-row:hover {
+  background-color: rgba(47, 79, 70, 0.055);
+  border-left-color: var(--accent);
+}
+
+.ledger-metrics .metric-row.is-active .metric-value {
+  color: var(--accent);
+  font-weight: 500;
+}
+
+/* Step Row Subtle Hover */
+.step-item {
+  transition: background-color 0.25s ease;
+}
+
+.step-item:hover .step-number {
+  color: var(--accent);
+}
+
+/* Interactive Pricing Estimator (Dark Offer Section) */
+.pricing-calc {
+  background-color: rgba(250, 249, 246, 0.03);
+}
+
+.calc-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin-bottom: 0.65rem;
+}
+
+.calc-spend-val {
+  font-size: 0.9rem;
+  color: var(--ink-on-dark);
+  font-weight: 500;
+}
+
+.calc-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(
+    to right,
+    #8eb8ac 0%,
+    #8eb8ac var(--slider-pct, 11%),
+    rgba(250, 249, 246, 0.2) var(--slider-pct, 11%),
+    rgba(250, 249, 246, 0.2) 100%
+  );
+  outline: none;
+  margin: 0.4rem 0 1rem;
+  cursor: pointer;
+}
+
+.calc-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 2px;
+  background: var(--ink-on-dark);
+  border: 2px solid var(--bg-dark);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.calc-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.18);
+}
+
+.calc-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 2px;
+  background: var(--ink-on-dark);
+  border: 2px solid var(--bg-dark);
+  cursor: pointer;
+}
+
+.calc-results {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid rgba(250, 249, 246, 0.12);
+}
+
+.calc-res-label {
+  display: block;
+  font-size: 0.65rem;
+  color: rgba(250, 249, 246, 0.58);
+  margin-bottom: 0.2rem;
+}
+
+.calc-res-val {
+  font-size: 0.92rem;
+  color: var(--ink-on-dark);
+  font-weight: 500;
+}
+
+.calc-res-highlight {
+  color: #a8d5c8;
+}
+
+.calc-note {
+  margin-top: 0.55rem;
+  font-size: 0.78rem;
+  color: rgba(250, 249, 246, 0.62);
 }

@@ -36,7 +36,7 @@
     rel="stylesheet"
   />
 
-  <link rel="stylesheet" href="styles/main.css?v=2" />
+  <link rel="stylesheet" href="styles/main.css?v=3" />
 
   <!--
     GOOGLE TAG MANAGER (GTM)
@@ -87,13 +87,14 @@
         <span class="arrow" aria-hidden="true">&rarr;</span>
       </a>
     </div>
+    <div class="scroll-progress" data-scroll-progress aria-hidden="true"></div>
   </header>
 
   <main id="inicio">
     <!-- 1. HERO SECTION -->
     <section class="section hero">
       <div class="container hero-grid">
-        <div class="hero-content">
+        <div class="hero-content" data-reveal>
           <p class="eyebrow mono">
             <span class="eyebrow-mark" aria-hidden="true"></span>
             Especialistas en Salud y Terapias Manuales
@@ -128,10 +129,10 @@
         </div>
 
         <!-- Caso real editorial (Flujo Kinésica) -->
-        <aside class="ledger" aria-label="Ejemplo real del sistema funcionando en Kinésica">
+        <aside class="ledger" data-reveal data-reveal-delay="120" aria-label="Ejemplo real del sistema funcionando en Kinésica">
           <div class="ledger-header">
             <span class="mono ledger-label">CASO REAL · <a href="https://www.kinesica.com.ar/" class="ledger-link" target="_blank" rel="noopener noreferrer">KINÉSICA &nearr;</a></span>
-            <span class="mono ledger-status">EN PRODUCCIÓN</span>
+            <span class="mono ledger-status"><span class="status-dot" aria-hidden="true"></span>EN PRODUCCIÓN</span>
           </div>
 
           <div class="ledger-meta">
@@ -196,7 +197,7 @@
         </div>
 
         <div class="comparison-table">
-          <div class="comparison-col comparison-problem">
+          <div class="comparison-col comparison-problem" data-reveal>
             <div class="col-header">
               <span class="mono col-tag">EL PROBLEMA</span>
               <h3 class="col-title">Por qué fallan las agencias genéricas en salud</h3>
@@ -211,7 +212,7 @@
             </ul>
           </div>
 
-          <div class="comparison-col comparison-solution">
+          <div class="comparison-col comparison-solution" data-reveal data-reveal-delay="100">
             <div class="col-header">
               <span class="mono col-tag col-tag-accent">NUESTRA SOLUCIÓN</span>
               <h3 class="col-title">Nuestro enfoque especializado</h3>
@@ -238,7 +239,7 @@
         </div>
 
         <ol class="steps-list">
-          <li class="step-item">
+          <li class="step-item" data-reveal>
             <div class="step-number mono" aria-hidden="true">01</div>
             <div class="step-heading">
               <h3>Estructura, web ad-hoc e integraciones</h3>
@@ -250,7 +251,7 @@
             </div>
           </li>
 
-          <li class="step-item">
+          <li class="step-item" data-reveal data-reveal-delay="80">
             <div class="step-number mono" aria-hidden="true">02</div>
             <div class="step-heading">
               <h3>Activación y optimización con IA</h3>
@@ -262,7 +263,7 @@
             </div>
           </li>
 
-          <li class="step-item">
+          <li class="step-item" data-reveal data-reveal-delay="160">
             <div class="step-number mono" aria-hidden="true">03</div>
             <div class="step-heading">
               <h3>Pacientes en tu WhatsApp</h3>
@@ -302,6 +303,33 @@
             <div class="pricing-row pricing-row-pilot">
               <span class="mono pricing-label">PROGRAMA PILOTO · PRIMEROS 60 DÍAS</span>
               <p class="pricing-pilot-val">50% OFF en el fee base (USD 50 / mes)</p>
+            </div>
+            <div class="pricing-row pricing-calc">
+              <div class="calc-head">
+                <label for="ad-spend-slider" class="mono pricing-label">SIMULÁ TU INVERSIÓN EN GOOGLE ADS</label>
+                <span id="ad-spend-value" class="mono calc-spend-val">USD 200</span>
+              </div>
+              <input
+                type="range"
+                id="ad-spend-slider"
+                class="calc-slider"
+                min="100"
+                max="1000"
+                step="50"
+                value="200"
+                aria-label="Inversión mensual estimada en Google Ads en dólares"
+              />
+              <div class="calc-results">
+                <div>
+                  <span class="mono calc-res-label">PILOTO (MES 1–2)</span>
+                  <strong id="calc-pilot-fee" class="mono calc-res-val calc-res-highlight">USD 65 / mes</strong>
+                </div>
+                <div>
+                  <span class="mono calc-res-label">ESTÁNDAR (MES 3+)</span>
+                  <strong id="calc-standard-fee" class="mono calc-res-val">USD 115 / mes</strong>
+                </div>
+              </div>
+              <p id="calc-variable-note" class="calc-note">Incluye USD 15 (15% sobre USD 100 excedentes)</p>
             </div>
           </div>
 
@@ -612,6 +640,6 @@
     </svg>
   </a>
 
-  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/main.js?v=2"></script>
 </body>
 </html>
