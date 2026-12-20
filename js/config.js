@@ -9,7 +9,7 @@ export const SITE_CONFIG = {
   // Formato internacional sin "+" ni espacios
   whatsappNumber: '34658444935',
   whatsappDefaultText:
-    'Hola! Quiero coordinar una call para gestionar Google Ads en mi consultorio (programa piloto 60 días al 50%).',
+    'Hola! Quiero coordinar una call para gestionar Google Ads en mi consultorio (programa piloto 90 días al 50%).',
   // Endpoint PHP en Hostinger que envía la consulta por email a martin.brude@gmail.com.
   formEndpoint: 'api/contact.php',
 };

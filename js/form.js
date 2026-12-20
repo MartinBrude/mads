@@ -49,7 +49,7 @@ export function initLeadForm() {
         ciudad: data.ciudad,
       });
 
-      const waMessage = `Hola! Soy ${data.nombre} (${data.especialidad}) en ${data.ciudad}. Mi contacto es ${data.contacto}. Quiero coordinar una call para Google Ads en mi consultorio (programa piloto 60 días al 50%).`;
+      const waMessage = `Hola! Soy ${data.nombre} (${data.especialidad}) en ${data.ciudad}. Mi contacto es ${data.contacto}. Quiero coordinar una call para Google Ads en mi consultorio (programa piloto 90 días al 50%).`;
       const waUrl = buildWhatsAppUrl(waMessage);
 
       if (!SITE_CONFIG.formEndpoint) {

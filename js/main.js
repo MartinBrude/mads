@@ -1,7 +1,7 @@
-import { SITE_CONFIG, buildWhatsAppUrl } from './config.js?v=5';
+import { SITE_CONFIG, buildWhatsAppUrl } from './config.js?v=6';
 import { initTracking } from './tracking.js?v=5';
 import { initAccordion } from './accordion.js?v=5';
-import { initLeadForm } from './form.js?v=5';
+import { initLeadForm } from './form.js?v=6';
 import { initMotion } from './motion.js?v=5';
 import { initCalculator } from './calculator.js?v=5';
 import { initDepth3D } from './depth3d.js?v=5';
